@@ -5,7 +5,7 @@ const Email = () => {
     const [email, setEmail] = useState("");
     const [reply, setReply] = useState("");
     const [loading, setLoading] = useState(false);
-    const [tone, setTone] = useState("professional"); // default tone
+    const [tone, setTone] = useState("professional"); 
 
     const handleClick = async (e) => {
         e.preventDefault();
