@@ -1,5 +1,8 @@
 SmartEmailAssistant
 
+
+Website : https://smart-email-assistant-pearl.vercel.app/
+
 SmartEmailAssistant is an AI-powered tool that helps users generate quick, professional email replies. It is available as both a web application and a browser extension, providing flexibility for different workflows.
 
 Features
@@ -89,12 +92,16 @@ Install dependencies for frontend and backend:
 
 # Frontend
 cd Client
+
 npm install
+
 npm run dev
 
 # Backend
 cd Server
+
 ./mvnw spring-boot:run
+
 
 Browser Extension
 Browser Extension will be published soon.
